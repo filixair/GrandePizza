@@ -12,28 +12,28 @@ interface Photo {
 const GALLERY_PHOTOS: Photo[] = [
   {
     id: 1,
-    src: "/src/assets/images/fresh_baked_pizza_1783683601655.jpg",
+    src: new URL('../assets/images/fresh_baked_pizza_1783683601655.jpg', import.meta.url).href,
     title: "Chrupiące Rękodzieło",
     desc: "Każde ciasto wyrabiamy ręcznie z najwyższej jakości mąki, pozwalając mu dojrzewać przez 24 godziny.",
     badge: "Świeży Wypiek"
   },
   {
     id: 2,
-    src: "/src/assets/images/cozy_pizza_table_1783683587496.jpg",
+    src: new URL('../assets/images/cozy_pizza_table_1783683587496.jpg', import.meta.url).href,
     title: "Domowa Biesiada",
     desc: "Miejsce na wspólne chwile z najbliższymi przy pachnącej, gorącej pizzy w blasku ciepłych świec.",
     badge: "Rodzinna Atmosfera"
   },
   {
     id: 3,
-    src: "/src/assets/images/grande_pizza_interior_1783594058147.jpg",
+    src: new URL('../assets/images/grande_pizza_interior_1783594058147.jpg', import.meta.url).href,
     title: "Kameralne Wnętrze",
     desc: "Ciepłe światło, zapach drewna i rodzinne pamiątki tworzą atmosferę, w której poczujesz się jak w domu.",
     badge: "Nasza Pizzeria"
   },
   {
     id: 4,
-    src: "/src/assets/images/grande_pizza_hero_1783594041662.jpg",
+    src: new URL('../assets/images/grande_pizza_hero_1783594041662.jpg', import.meta.url).href,
     title: "Nasza Duma",
     desc: "Obfitość świeżych składników i idealnie stopiony ser Mozzarella Galbani na rumianym cieście.",
     badge: "Grande Pizza"

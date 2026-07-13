@@ -6,7 +6,7 @@ export default function AboutUs() {
   const [isSubmitted, setIsSubmitted] = useState(false);
 
   // Use the exact generated interior image path
-  const interiorImageSrc = '/src/assets/images/grande_pizza_interior_1783594058147.jpg';
+  const interiorImageSrc = new URL('../assets/images/grande_pizza_interior_1783594058147.jpg', import.meta.url).href;
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();

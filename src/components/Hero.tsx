@@ -5,7 +5,7 @@ interface HeroProps {
 }
 
 export default function Hero({ onScrollToSection }: HeroProps) {
-  const heroImageSrc = '/src/assets/images/grande_pizza_hero_1783594041662.jpg';
+  const heroImageSrc = new URL('../assets/images/grande_pizza_hero_1783594041662.jpg', import.meta.url).href;
 
   return (
     <section id="hero" className="relative bg-[#faf7f2] overflow-hidden py-10 md:py-16 border-b border-amber-900/10">
